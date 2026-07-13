@@ -1,0 +1,49 @@
+package transactions;
+
+import user.User;
+
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
+
+public class Expense {
+    private UUID id;
+    private  String description;
+    private double amount;
+    private User payer;
+    private List<User> participants;
+    private Map<User,Double> shares;
+
+    public Expense( String description, double amount, User payer, List<User> participants, Map<User, Double> shares) {
+        this.id = UUID.randomUUID();
+        this.description = description;
+        this.amount = amount;
+        this.payer = payer;
+        this.participants = participants;
+        this.shares = shares;
+    }
+
+    public UUID getId() {
+        return id;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public double getAmount() {
+        return amount;
+    }
+
+    public User getPayer() {
+        return payer;
+    }
+
+    public List<User> getParticipants() {
+        return participants;
+    }
+
+    public Map<User, Double> getShares() {
+        return shares;
+    }
+}
