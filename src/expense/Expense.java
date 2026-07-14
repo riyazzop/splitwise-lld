@@ -1,4 +1,4 @@
-package transactions;
+package expense;
 
 import user.User;
 
@@ -7,7 +7,7 @@ import java.util.Map;
 import java.util.UUID;
 
 public class Expense {
-    private UUID id;
+    private String id;
     private  String description;
     private double amount;
     private User payer;
@@ -15,7 +15,7 @@ public class Expense {
     private Map<User,Double> shares;
 
     public Expense( String description, double amount, User payer, List<User> participants, Map<User, Double> shares) {
-        this.id = UUID.randomUUID();
+        this.id = UUID.randomUUID().toString();
         this.description = description;
         this.amount = amount;
         this.payer = payer;
@@ -23,7 +23,7 @@ public class Expense {
         this.shares = shares;
     }
 
-    public UUID getId() {
+    public String getId() {
         return id;
     }
 

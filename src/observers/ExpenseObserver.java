@@ -1,6 +1,6 @@
 package observers;
 
-import transactions.Expense;
+import expense.Expense;
 
 public interface ExpenseObserver {
     public void onExpenseAdded(Expense expense);

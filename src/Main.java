@@ -1,3 +1,6 @@
-void main() {
-    System.out.println(UUID.randomUUID());
+
+class Main{
+    static void main(String[] args) {
+        System.out.println("GGVJHGVK");
+    }
 }
