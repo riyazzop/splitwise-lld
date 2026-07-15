@@ -36,6 +36,13 @@ public  class User {
     }
 
     @Override
+    public String toString() {
+        return "User{" +
+                "name='" + name + '\'' +
+                '}';
+    }
+
+    @Override
     public int hashCode() {
         return Objects.hash( id);
     }
